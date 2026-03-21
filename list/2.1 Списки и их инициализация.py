@@ -1,0 +1,18 @@
+# number_list = [1, 5, 2, -7, 6]
+# for _ in range(5): 
+#     new_num = int(input("Введите число: "))
+#     number_list.append(new_num) # append = добавить в конец (перевод)
+# for number in number_list:
+#     print(number, "** 2 =", number ** 2)
+
+
+
+# for number in 1, 5, 2, -7, 6:
+#     print(number, "** 2 =", number **2)
+
+#meters = int(input("Введите кол-во метров: "))
+for meters in 100, 90, 95, 87, 102:
+    if meters % 3 == 0:
+        print(meters, 'Не Подходит')
+    else:
+        print(meters, 'Подходит')
