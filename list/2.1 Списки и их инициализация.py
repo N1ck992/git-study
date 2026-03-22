@@ -16,9 +16,14 @@
 #         print(meters, 'Не Подходит')
 #     else:
 #         print(meters, 'Подходит')
+######################################################
+# for number in [3, 7, 5, 6, 4]:
+#     for power in [2, 3, 4]:
+#         print(number ** power, end=' ')
+#     print()
+# тут print() и end=" " чисто для красивого вывода.
+######################################################
 
-
-for number in [3, 7, 5, 6, 4]:
-    for power in [2, 3, 4]:
-        print(number ** power, end=' ')
-    print()
+for number in [345, 19, 87, 1020, 421]:
+    if 100 < number < 999 and number % 5 == 0:
+        print(f"Вы победили, ваше число {number}")
