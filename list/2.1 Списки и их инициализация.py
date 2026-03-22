@@ -9,10 +9,16 @@
 
 # for number in 1, 5, 2, -7, 6:
 #     print(number, "** 2 =", number **2)
+#############################################
+# meters = int(input("Введите кол-во метров: "))
+# for meters in 100, 90, 95, 87, 102:
+#     if meters % 3 == 0:
+#         print(meters, 'Не Подходит')
+#     else:
+#         print(meters, 'Подходит')
 
-#meters = int(input("Введите кол-во метров: "))
-for meters in 100, 90, 95, 87, 102:
-    if meters % 3 == 0:
-        print(meters, 'Не Подходит')
-    else:
-        print(meters, 'Подходит')
+
+for number in [3, 7, 5, 6, 4]:
+    for power in [2, 3, 4]:
+        print(number ** power, end=' ')
+    print()
