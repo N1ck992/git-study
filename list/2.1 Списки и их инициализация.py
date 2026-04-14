@@ -24,6 +24,25 @@
 # тут print() и end=" " чисто для красивого вывода.
 ######################################################
 
-for number in [345, 19, 87, 1020, 421]:
-    if 100 < number < 999 and number % 5 == 0:
-        print(f"Вы победили, ваше число {number}")
+#for number in [345, 19, 87, 1020, 421]:
+#    if 100 < number < 999 and number % 5 == 0:
+#        print(f"Вы победили, ваше число {number}")
+
+numbers = [3,7,5]
+
+while True:
+
+ number = int(input('Новое число (или q для выхода): '))
+ if number == 'q':
+     break
+ number = int(number)
+
+ numbers.append(number)
+
+ print('Текущий список чисел:', numbers)
+
+ for otvet in numbers:
+
+   print(f"{otvet}: квадрат={otvet**2}, куб={otvet**3}, степень4={otvet**4}")
+
+ print()
